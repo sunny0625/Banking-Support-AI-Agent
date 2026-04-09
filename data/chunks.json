@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "bank_chunk_0",
+    "text": "# Transactions, Transfers and Payments \u2014 Banking FAQ\n\ncategory: transactions_transfers\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_1",
+    "text": "## I transferred money but the recipient has not received it \u2014 what should I do?\n\nResolution depends on the payment mode used:"
+  },
+  {
+    "id": "bank_chunk_2",
+    "text": "UPI Transfer:\n- Success with reference number: Recipient bank may take up to 30 minutes. If not received in 1 hour, raise a dispute via your UPI app \u2192 Transaction History \u2192 Raise Dispute.\n- Debited but no reference: Amount will auto-reverse within 24\u201348 hours. No action needed."
+  },
+  {
+    "id": "bank_chunk_3",
+    "text": "IMPS Transfer:\n- Settlement is immediate. If recipient not credited within 2 hours, contact support with the IMPS reference number (UTR). We will trace the transaction.\n\nNEFT Transfer:\n- Settlement happens in hourly batches. Allow 2\u20134 hours during banking hours. NEFT initiated after 7 PM settles next morning."
+  },
+  {
+    "id": "bank_chunk_4",
+    "text": "RTGS Transfer:\n- Settlement within 30 minutes during RTGS hours. If delayed, contact support immediately with UTR number.\n\nAlways save the UTR (Unique Transaction Reference) number immediately after any transfer. This is required for all dispute resolution.\n\n---"
+  },
+  {
+    "id": "bank_chunk_5",
+    "text": "## I entered the wrong account number for a transfer \u2014 can I reverse it?\n\nActing quickly is critical. The outcome depends on whether the beneficiary account exists:\n\nCase 1 \u2014 Wrong account number does not exist:\nThe transaction will be automatically reversed within 24\u201348 hours. No action needed."
+  },
+  {
+    "id": "bank_chunk_6",
+    "text": "Case 2 \u2014 Amount credited to a wrong but existing account:\n- Contact our support immediately: 1800-419-5959\n- File a transaction recall request with the UTR number and details of the mistake\n- We will contact the recipient's bank requesting a reversal\n- The recipient's bank will notify the account holder and ask for consent to return"
+  },
+  {
+    "id": "bank_chunk_7",
+    "text": "- If the recipient agrees: Reversal within 7 working days\n- If the recipient refuses: You will need to approach a court. The bank cannot force a reversal without consent."
+  },
+  {
+    "id": "bank_chunk_8",
+    "text": "Prevention: Always use UPI ID or saved beneficiaries for transfers. Double-check the last 4 digits of the account number and IFSC before confirming high-value transfers.\n\n---"
+  },
+  {
+    "id": "bank_chunk_9",
+    "text": "## What is a UTR number and how do I find it?\n\nUTR stands for Unique Transaction Reference \u2014 it is a unique alphanumeric code generated for every NEFT, RTGS, and IMPS transaction. It is the primary identifier used for tracing any transfer."
+  },
+  {
+    "id": "bank_chunk_10",
+    "text": "Format:\n- NEFT: 16 characters (e.g., HDFC326184857283)\n- RTGS: 22 characters\n- IMPS: 12-digit numeric reference"
+  },
+  {
+    "id": "bank_chunk_11",
+    "text": "Where to find UTR:\n- Transaction confirmation screen immediately after transfer\n- NetBanking \u2192 Account Statement \u2192 Click on the transaction \u2192 View Details\n- SMS/Email confirmation of the transfer\n- Mobile App \u2192 Transaction History \u2192 Select transaction \u2192 UTR shown in details"
+  },
+  {
+    "id": "bank_chunk_12",
+    "text": "Always note the UTR immediately after any transfer. Without UTR, tracing a delayed payment takes significantly longer.\n\n---"
+  },
+  {
+    "id": "bank_chunk_13",
+    "text": "## Why was my UPI transaction declined?\n\nCommon reasons for UPI payment failure:\n\nBank server issue (Error Code: UPI \u2014 B): Recipient bank servers are temporarily unavailable. Try after 10\u201315 minutes."
+  },
+  {
+    "id": "bank_chunk_14",
+    "text": "Daily limit exceeded: UPI has a daily limit of Rs. 1,00,000 per day per bank account (Rs. 2,00,000 for verified merchants). Check your remaining limit in the UPI app.\n\nIncorrect UPI PIN: 3 wrong UPI PIN attempts locks the UPI for 24 hours. Reset via your UPI app \u2192 Settings \u2192 Reset UPI PIN."
+  },
+  {
+    "id": "bank_chunk_15",
+    "text": "Account not linked properly: Deregister and re-register your bank account in the UPI app.\n\nInsufficient balance: Your available balance (not current balance) must be sufficient.\n\nSIM card issue: If you have changed your SIM or phone, re-register your mobile number with UPI."
+  },
+  {
+    "id": "bank_chunk_16",
+    "text": "Transaction timed out: If money was debited but transaction shows failed, the amount auto-reverses within 24\u201348 hours (RBI mandate).\n\n---"
+  },
+  {
+    "id": "bank_chunk_17",
+    "text": "## How do I add a new beneficiary for fund transfer?\n\nAdding a beneficiary is required before NEFT/RTGS transfers (not required for UPI or IMPS using mobile number)."
+  },
+  {
+    "id": "bank_chunk_18",
+    "text": "Steps:\n1. NetBanking: Transfer \u2192 Manage Beneficiaries \u2192 Add Beneficiary\n2. Select type: Within bank (Axis to Axis) or Other bank\n3. Enter: Account number, Confirm account number, Account holder name, IFSC code\n4. OTP verification on registered mobile\n5. Beneficiary activation: 30 minutes (some banks up to 4 hours for first-time addition)"
+  },
+  {
+    "id": "bank_chunk_19",
+    "text": "First-time addition limit: For 24 hours after adding a new beneficiary, the transfer limit is capped at Rs. 50,000 as a security measure. This limit resets the next day.\n\nVerification tip: Before adding, do a small UPI transfer of Rs. 1 to verify the account number and name match.\n\n---"
+  },
+  {
+    "id": "bank_chunk_20",
+    "text": "## What is a failed transaction? Will my money be refunded?\n\nA transaction is considered failed when it was initiated, amount was debited, but the recipient did not receive the funds."
+  },
+  {
+    "id": "bank_chunk_21",
+    "text": "RBI mandates automatic reversal timelines:\n- UPI: Within 24 hours (typically within 1 hour)\n- IMPS: Within 24 hours\n- NEFT: Within 24 hours if beneficiary bank rejects\n- Card transactions (online): Within 5\u20137 working days\n- ATM cash not dispensed: Within 5 working days"
+  },
+  {
+    "id": "bank_chunk_22",
+    "text": "If auto-reversal does not happen within these timelines, contact support with the transaction date, amount, and UTR. You are entitled to compensation under RBI guidelines \u2014 Rs. 100 per day for each day of delay beyond the prescribed timeline.\n\n---"
+  },
+  {
+    "id": "bank_chunk_23",
+    "text": "## How do I set up an auto-debit or standing instruction?\n\nStanding instructions allow automatic recurring payments from your account."
+  },
+  {
+    "id": "bank_chunk_24",
+    "text": "Types:\n- Internal SI: Transfer from your savings to your RD, loan EMI, or another account within the bank\n- External SI: Auto-debit to another bank account via NACH (National Automated Clearing House)\n- Bill payments: Electricity, gas, insurance premiums via SI"
+  },
+  {
+    "id": "bank_chunk_25",
+    "text": "Setup:\n- NetBanking: Payments \u2192 Standing Instructions \u2192 Add New \u2192 Enter amount, frequency, start date, end date\n- For NACH mandates (EMIs): The lending institution handles setup \u2014 you provide your account and IFSC, they register the mandate with NPCI"
+  },
+  {
+    "id": "bank_chunk_26",
+    "text": "Charges: Internal SIs are typically free. NACH mandate registration may have a one-time charge of Rs. 50\u2013100.\n\nTo cancel: NetBanking \u2192 Payments \u2192 Standing Instructions \u2192 View All \u2192 Cancel. Cancel at least 3 working days before the next debit date.\n\n---"
+  },
+  {
+    "id": "bank_chunk_27",
+    "text": "## My EMI was not debited on the due date \u2014 what happens?\n\nIf your loan EMI or credit card auto-debit fails:\n\nInsufficient balance: The EMI will be re-attempted once (typically next business day). If it fails again, a cheque dishonour or mandate failure charge of Rs. 400\u2013500 is applied to your account. Your loan account is marked as overdue."
+  },
+  {
+    "id": "bank_chunk_28",
+    "text": "Impact:\n- One missed EMI: Overdue notice, late payment charges added to loan account\n- 30+ days overdue: Reported to CIBIL as SMA (Special Mention Account) \u2014 impacts your credit score\n- 90+ days overdue: Classified as NPA (Non-Performing Asset) \u2014 severe credit score impact"
+  },
+  {
+    "id": "bank_chunk_29",
+    "text": "Action: Transfer funds to the account immediately and contact your loan relationship manager. Request a one-time waiver of late payment charges if it was a genuine oversight and your track record is good.\n\n---"
+  },
+  {
+    "id": "bank_chunk_30",
+    "text": "## What is a NACH mandate and how do I cancel it?\n\nNACH (National Automated Clearing House) mandate is a digital authorisation that allows a company (lender, insurance provider, SIP) to auto-debit a fixed or variable amount from your account on recurring dates."
+  },
+  {
+    "id": "bank_chunk_31",
+    "text": "You can check all active NACH mandates:\n- NetBanking \u2192 Payments \u2192 NACH Mandate Management \u2192 View Active Mandates\n- NPCI's website: nach.npci.org.in \u2192 Mandate Enquiry \u2192 Enter account number"
+  },
+  {
+    "id": "bank_chunk_32",
+    "text": "To cancel a mandate:\n- NetBanking: Payments \u2192 Manage Mandates \u2192 Select mandate \u2192 Cancel\n- This must be done at least 3 working days before the next debit date\n- For loan EMI mandates: Contact your lender first \u2014 cancelling EMI mandate without loan closure may default your loan\n\n---"
+  },
+  {
+    "id": "bank_chunk_33",
+    "text": "## How do I make a tax payment (advance tax, self-assessment tax) via NetBanking?\n\nTax payments can be made directly via your bank's NetBanking:"
+  },
+  {
+    "id": "bank_chunk_34",
+    "text": "1. Go to NetBanking \u2192 Payments \u2192 Tax Payments \u2192 Income Tax\n2. Select Challan type: ITNS 280 (income tax), ITNS 281 (TDS)\n3. Enter PAN, assessment year, type of payment (advance tax, self-assessment), amount\n4. Confirm and pay \u2014 a challan with CIN (Challan Identification Number) is generated\n5. Save the CIN receipt \u2014 needed for ITR filing"
+  },
+  {
+    "id": "bank_chunk_35",
+    "text": "Alternatively, pay directly on incometax.gov.in \u2192 e-Pay Tax \u2192 Select your bank.\n\nProcessing: Immediate. Tax credit appears in your Form 26AS within 24\u201348 hours.\n\n---"
+  },
+  {
+    "id": "bank_chunk_36",
+    "text": "## What is positive pay confirmation and why is it required?\n\nPositive pay is an RBI-mandated fraud prevention system for high-value cheques."
+  },
+  {
+    "id": "bank_chunk_37",
+    "text": "For cheques of Rs. 50,000 and above:\n- The cheque issuer must submit cheque details (date, amount, payee name, account number) to the bank before presenting\n- Submission via: NetBanking \u2192 Cheque Services \u2192 Positive Pay \u2192 Add Cheque Details\n- Or via Mobile App or SMS or branch"
+  },
+  {
+    "id": "bank_chunk_38",
+    "text": "If positive pay is not submitted, the bank may return the cheque with \"Positive Pay mismatch\" reason. Always submit positive pay at least 1 business day before the cheque is expected to be presented for clearing."
+  },
+  {
+    "id": "bank_chunk_39",
+    "text": "# NetBanking, UPI and Digital Banking Services \u2014 Banking FAQ\n\ncategory: digital_banking\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_40",
+    "text": "## How do I register for NetBanking?\n\nNetBanking registration is instant if you have your debit card handy."
+  },
+  {
+    "id": "bank_chunk_41",
+    "text": "Online self-registration:\n1. Go to netbanking.axisbank.com \u2192 New User \u2192 Register\n2. Enter your account number and registered mobile number\n3. Enter your debit card number, expiry date, and PIN\n4. OTP verification on registered mobile\n5. Set your Customer ID and NetBanking password\n6. You are registered \u2014 login immediately"
+  },
+  {
+    "id": "bank_chunk_42",
+    "text": "First login checklist:\n- Login \u2192 My Profile \u2192 Update email address (mandatory for statement delivery)\n- Enable transaction SMS and email alerts\n- Set your security question and answer (used for password reset)"
+  },
+  {
+    "id": "bank_chunk_43",
+    "text": "If you don't have an active debit card:\n- Visit your branch with original Aadhaar and PAN\n- Fill the NetBanking registration form\n- You will receive a welcome kit with Customer ID within 5 working days\n\n---"
+  },
+  {
+    "id": "bank_chunk_44",
+    "text": "## I forgot my NetBanking Customer ID \u2014 how do I find it?\n\nYour Customer ID is a unique 8\u201311 digit number assigned when your account was opened."
+  },
+  {
+    "id": "bank_chunk_45",
+    "text": "Where to find it:\n- Welcome letter received when account was opened (physical or email)\n- Account statement (printed on the top of every statement)\n- First page of your cheque book\n- Mobile App \u2192 My Profile \u2192 Customer Information \u2192 Customer ID shown"
+  },
+  {
+    "id": "bank_chunk_46",
+    "text": "If none of the above work:\n- Call 1800-419-5959 with your account number and registered mobile \u2014 Customer ID will be shared after verification\n- Visit any branch with your PAN and Aadhaar\n\n---"
+  },
+  {
+    "id": "bank_chunk_47",
+    "text": "## How do I reset my NetBanking password?\n\nSelf-service password reset (available 24/7):\n\nMethod 1 \u2014 Via debit card:\n1. NetBanking login page \u2192 Forgot Password \u2192 Reset via Debit Card\n2. Enter Customer ID, registered mobile, debit card number, and PIN\n3. OTP on registered mobile \u2192 Set new password"
+  },
+  {
+    "id": "bank_chunk_48",
+    "text": "Method 2 \u2014 Via registered email:\n1. Forgot Password \u2192 Reset via Email\n2. Enter Customer ID \u2192 Verification link sent to registered email\n3. Click link \u2192 Set new password"
+  },
+  {
+    "id": "bank_chunk_49",
+    "text": "Method 3 \u2014 Via OTP only (limited reset):\n1. Forgot Password \u2192 Mobile OTP \u2192 Enter Customer ID and mobile number\n2. OTP sent \u2192 Verify \u2192 Temporary password issued\n3. Login with temporary password and set a permanent one immediately"
+  },
+  {
+    "id": "bank_chunk_50",
+    "text": "Password rules: Minimum 8 characters. Must include uppercase, lowercase, number, and special character. Cannot be the same as last 5 passwords.\n\n---"
+  },
+  {
+    "id": "bank_chunk_51",
+    "text": "## How do I register for UPI and what is a UPI ID?\n\nUPI (Unified Payments Interface) allows instant bank-to-bank transfers using a virtual payment address (UPI ID).\n\nYour UPI ID format: mobilenumber@axisbank or yourname@axisbank"
+  },
+  {
+    "id": "bank_chunk_52",
+    "text": "Registration via any UPI app (Google Pay, PhonePe, BHIM, Paytm):\n1. Download any UPI app\n2. Verify your mobile number (must be the mobile linked to your bank account)\n3. Select your bank \u2192 Verify account via debit card last 6 digits and expiry\n4. Your UPI ID is created automatically\n5. Set a 4 or 6 digit UPI PIN (different from ATM PIN)"
+  },
+  {
+    "id": "bank_chunk_53",
+    "text": "You can have multiple UPI IDs across different apps \u2014 all linked to the same bank account. UPI PIN is specific to each app.\n\n---"
+  },
+  {
+    "id": "bank_chunk_54",
+    "text": "## How do I set or reset my UPI PIN?\n\nUPI PIN setup (first time):\n1. Open UPI app \u2192 Settings \u2192 Manage Bank Accounts \u2192 Set UPI PIN\n2. Enter debit card last 6 digits and expiry date\n3. OTP on registered mobile\n4. Set 4 or 6 digit UPI PIN \u2192 Confirm"
+  },
+  {
+    "id": "bank_chunk_55",
+    "text": "UPI PIN reset (forgot PIN):\n1. UPI app \u2192 Settings \u2192 Manage Bank Accounts \u2192 Forgot UPI PIN / Reset UPI PIN\n2. Same process as setup \u2014 debit card details + OTP \u2192 Set new PIN\n\nImportant: UPI PIN is not the same as your ATM PIN. Each UPI app has its own UPI PIN for the same account. Changing PIN in one app does not affect other apps."
+  },
+  {
+    "id": "bank_chunk_56",
+    "text": "Never share your UPI PIN with anyone \u2014 sharing it will immediately allow the person to make payments from your account without any further verification.\n\n---"
+  },
+  {
+    "id": "bank_chunk_57",
+    "text": "## Can I have UPI without a debit card?\n\nYes, from 2024, NPCI allows UPI registration without a debit card:\n\nAlternative verification methods:\n- Aadhaar OTP verification: Your Aadhaar-linked mobile receives an OTP for bank account verification\n- Net Banking credentials: Some apps allow verification via NetBanking login"
+  },
+  {
+    "id": "bank_chunk_58",
+    "text": "This is useful for customers whose debit cards have expired or who haven't received their debit card yet.\n\nNote: The mobile number used for UPI must be the same mobile number registered with your bank account. If they are different, update your bank-registered mobile first.\n\n---"
+  },
+  {
+    "id": "bank_chunk_59",
+    "text": "## What are the charges for using NetBanking and UPI?\n\nNetBanking charges:\n- Account statement download: Free\n- Fund transfer via NEFT: Free (up to Rs. 10,000 per day free; beyond that Rs. 2.50 per transaction)\n- Fund transfer via IMPS: Rs. 5\u201325 depending on amount\n- Bill payment: Free\n- Cheque stop payment: Rs. 100 per request"
+  },
+  {
+    "id": "bank_chunk_60",
+    "text": "UPI charges (effective from 2024):\n- Peer to peer (P2P) transfers: Free\n- Merchant payments: Free for customers; merchants with large volumes may pay MDR\n- UPI Lite transactions (below Rs. 500): Free, no PIN required\n- Credit card on UPI (RuPay credit card): Free; Visa/Mastercard credit card on UPI: 1.1% MDR (charged to merchant, not customer)"
+  },
+  {
+    "id": "bank_chunk_61",
+    "text": "---"
+  },
+  {
+    "id": "bank_chunk_62",
+    "text": "## What is UPI Lite and how is it different from regular UPI?\n\nUPI Lite is a simplified, offline-capable UPI payment mode for small value transactions (up to Rs. 500 per transaction, maximum Rs. 2,000 balance in UPI Lite wallet).\n\nKey differences from regular UPI:"
+  },
+  {
+    "id": "bank_chunk_63",
+    "text": "Key differences from regular UPI:\n\n| Feature | Regular UPI | UPI Lite |\n|---|---|---|\n| Max transaction | Rs. 1,00,000 | Rs. 500 |\n| PIN required | Yes | No |\n| Internet | Always required | Works offline (NFC) |\n| Speed | 2\u20135 seconds | Near-instant |\n| Bank server | Required | Not required for small txns |"
+  },
+  {
+    "id": "bank_chunk_64",
+    "text": "Setup: UPI app \u2192 Enable UPI Lite \u2192 Load balance from bank account (works like a small wallet).\n\nBest for: Daily small purchases \u2014 tea, bus tickets, parking, small groceries.\n\n---"
+  },
+  {
+    "id": "bank_chunk_65",
+    "text": "## How do I pay bills using NetBanking or the mobile app?"
+  },
+  {
+    "id": "bank_chunk_66",
+    "text": "Bill payment via NetBanking:\n1. NetBanking \u2192 Payments \u2192 Bill Pay \u2192 Add Biller\n2. Select biller category: Electricity, Gas, Mobile, Broadband, DTH, Insurance, Credit Card\n3. Enter your consumer/account number and biller details \u2192 Verify \u2192 Save biller\n4. Next month: Payments \u2192 Bill Pay \u2192 Select saved biller \u2192 Pay"
+  },
+  {
+    "id": "bank_chunk_67",
+    "text": "Auto pay (BillPay AutoPay):\n- Set up automatic bill payment on due date\n- NetBanking \u2192 Bill Pay \u2192 Select biller \u2192 Enable AutoPay \u2192 Set maximum amount limit\n- You receive SMS 3 days before auto-payment\n\nSupported billers: Over 500 billers including BESCOM, MSEB, BSNL, Airtel, Jio, Tata Power, LIC, HDFC Life, all major credit cards.\n\n---"
+  },
+  {
+    "id": "bank_chunk_68",
+    "text": "## How do I link my FASTag to my bank account?\n\nFASTag is the RFID-based toll payment system linked to your bank account.\n\nRecharge via NetBanking:\n1. NetBanking \u2192 Payments \u2192 FASTag \u2192 Recharge\n2. Enter your FASTag ID or vehicle registration number\n3. Enter amount \u2192 Pay via account balance"
+  },
+  {
+    "id": "bank_chunk_69",
+    "text": "Recharge via UPI:\n- Open Google Pay or PhonePe \u2192 FASTag Recharge \u2192 Enter vehicle number \u2192 Pay\n\nMinimum recharge: Rs. 100. FASTag is wallet-based \u2014 maintain adequate balance for seamless toll payment.\n\nCheck FASTag balance: SMS \"NBAL <VRN>\" to 56070 or check on the NETC FASTag portal."
+  },
+  {
+    "id": "bank_chunk_70",
+    "text": "If your FASTag is issued by our bank: NetBanking \u2192 My Accounts \u2192 FASTag Account \u2192 Check balance, view transactions.\n\n---"
+  },
+  {
+    "id": "bank_chunk_71",
+    "text": "## What should I do if I receive a suspicious SMS or email claiming to be from the bank?\n\nIdentifying fake bank communications:"
+  },
+  {
+    "id": "bank_chunk_72",
+    "text": "Identifying fake bank communications:\n\nRed flags in SMS:\n- Link that does not go to the bank's official domain (axisbank.com, hdfcbank.com)\n- Urgency language: \"Your account will be suspended in 24 hours\"\n- Asking you to call back on a different number\n- Offering rewards or prizes in exchange for OTP"
+  },
+  {
+    "id": "bank_chunk_73",
+    "text": "Red flags in emails:\n- Sender address not from the official bank domain\n- Generic greeting (\"Dear Customer\" instead of your name)\n- Attachments asking you to open or download\n- Links when hovered show a different URL than displayed"
+  },
+  {
+    "id": "bank_chunk_74",
+    "text": "What to do:\n1. Do NOT click any links in suspicious messages\n2. Do NOT call any number given in the message \u2014 call only 1800-419-5959\n3. Forward the suspicious SMS to 8691-900-000 (bank's fraud SMS reporting number)\n4. Report suspicious emails to phishing@axisbank.com"
+  },
+  {
+    "id": "bank_chunk_75",
+    "text": "5. If you accidentally clicked a link: Change your NetBanking password and UPI PIN immediately and call support"
+  },
+  {
+    "id": "bank_chunk_76",
+    "text": "Remember: The bank's SMS will only ask you to call official numbers or visit the official website \u2014 never to click a link to verify your account."
+  },
+  {
+    "id": "bank_chunk_77",
+    "text": "# Quick Reference \u2014 Common Banking Queries\n\ncategory: quick_reference\nlast_updated: 2024-12-01\nsource: banking-help-centre\nnote: Short direct answers optimised for AI agent retrieval on high-frequency queries.\n\n---"
+  },
+  {
+    "id": "bank_chunk_78",
+    "text": "## What is the customer care number for the bank?\n\n24/7 Customer Care: 1800-419-5959 (toll-free)\nCredit Card Helpline: 1800-419-5960 (toll-free)\nFraud Reporting Hotline: 1800-419-5959 \u2192 Press 9\nInternational callers: +91-22-6798-7700\n\n---"
+  },
+  {
+    "id": "bank_chunk_79",
+    "text": "## How long does a cheque take to clear?\n\nLocal cheques (same city clearing): 2 business days.\nOutstation cheques: 3\u20135 business days.\nHigh-value cheques (Rs. 1 lakh and above in CTS clearing): 1 business day.\n\n---"
+  },
+  {
+    "id": "bank_chunk_80",
+    "text": "## What is the charge for an ATM transaction at another bank's ATM?\n\nFirst 5 transactions per month at other bank ATMs: Free (in metro cities, first 3 are free).\nBeyond free limit: Rs. 21 per financial transaction, Rs. 8.50 per non-financial transaction.\nInternational ATM: Rs. 125 per transaction + 3.5% currency markup.\n\n---"
+  },
+  {
+    "id": "bank_chunk_81",
+    "text": "## How do I apply for a cheque book?\n\nNetBanking \u2192 Requests \u2192 Cheque Book Request \u2192 Select number of leaves (25/50/100) \u2192 Confirm delivery address. Delivered in 5\u20137 working days. Alternatively, mobile app \u2192 Services \u2192 Cheque Book Request.\n\n---"
+  },
+  {
+    "id": "bank_chunk_82",
+    "text": "## How do I stop payment on a cheque?\n\nNetBanking \u2192 Requests \u2192 Stop Payment \u2192 Enter cheque number or range \u2192 Confirm. Charge: Rs. 100 per stop payment request. Stop payment must be placed before the cheque is presented for clearing.\n\n---"
+  },
+  {
+    "id": "bank_chunk_83",
+    "text": "## What is CIBIL score and what is a good score?\n\nCIBIL score ranges from 300 to 900. Above 750 is considered good for loan eligibility. Above 800 is excellent \u2014 you qualify for best interest rates. Below 650 may result in loan rejection or higher rates.\n\n---"
+  },
+  {
+    "id": "bank_chunk_84",
+    "text": "## How do I check my CIBIL score for free?\n\nVia NetBanking: Login \u2192 My Profile \u2192 CIBIL Score \u2192 View Free Report (once per year free). Or visit cibil.com \u2014 one free report per year under RBI mandate.\n\n---"
+  },
+  {
+    "id": "bank_chunk_85",
+    "text": "## What documents are needed to open a savings account?\n\nPAN card (mandatory). Aadhaar card for address proof. One passport-size photograph. Minimum opening balance (varies by account type: Rs. 0 for zero-balance, Rs. 10,000 for regular savings). Account can also be opened online via Video KYC in 10 minutes.\n\n---"
+  },
+  {
+    "id": "bank_chunk_86",
+    "text": "## How do I add a nominee to my account?\n\nNetBanking \u2192 My Profile \u2192 Nominee Management \u2192 Add Nominee \u2192 Enter nominee name, date of birth, relationship, and share percentage \u2192 OTP confirmation. Or visit branch with Form DA-1 (nomination form). Nominee can claim account proceeds on account holder's death.\n\n---"
+  },
+  {
+    "id": "bank_chunk_87",
+    "text": "## What is the interest rate on a savings account?\n\n3.5% per annum on daily balance below Rs. 50 lakh. 4.0% per annum on daily balance above Rs. 50 lakh. Interest is credited quarterly. Senior citizens get an additional 0.5% above Rs. 10 lakh balance.\n\n---"
+  },
+  {
+    "id": "bank_chunk_88",
+    "text": "## How do I get a duplicate account statement for visa purposes?\n\nNetBanking \u2192 Accounts \u2192 Statement \u2192 Select date range (up to 6 months for visa) \u2192 Download PDF. For certified bank statement with bank seal and stamp, visit your home branch and collect within 2 working days. Charges: Rs. 150 per certified statement.\n\n---"
+  },
+  {
+    "id": "bank_chunk_89",
+    "text": "## What is the difference between a savings account and a current account?\n\nSavings account: For individuals; earns interest; limits on monthly transactions (typically 3\u20135 free cash withdrawals). Current account: For businesses; no interest; unlimited transactions; overdraft facility available; higher MAB requirement (Rs. 25,000\u20131,00,000).\n\n---"
+  },
+  {
+    "id": "bank_chunk_90",
+    "text": "## How do I update my address in bank records?\n\nNetBanking \u2192 My Profile \u2192 Update Address \u2192 Enter new address \u2192 Submit supporting proof (Aadhaar, utility bill, or rent agreement) \u2192 OTP verification. Change is reflected within 48 hours. Alternatively, visit branch with original address proof.\n\n---"
+  },
+  {
+    "id": "bank_chunk_91",
+    "text": "## What is the processing fee for a personal loan?\n\nProcessing fee: 1\u20132% of the loan amount, minimum Rs. 5,000, maximum Rs. 25,000. Charged upfront and deducted from disbursal amount. GST at 18% applicable on processing fee.\n\n---"
+  },
+  {
+    "id": "bank_chunk_92",
+    "text": "## My ATM card has expired \u2014 how do I get a new one?"
+  },
+  {
+    "id": "bank_chunk_93",
+    "text": "New card is automatically dispatched 30 days before expiry to your registered address. If not received by expiry date, call 1800-419-5959 or request replacement via NetBanking \u2192 Cards \u2192 Replace Card \u2192 Reason: Expired Card. Delivered in 5\u20137 working days. First replacement is free; subsequent replacements: Rs. 200.\n\n---"
+  },
+  {
+    "id": "bank_chunk_94",
+    "text": "## What is a bank guarantee and how do I apply for one?\n\nA bank guarantee is the bank's commitment to pay a third party if you fail to fulfil a contractual obligation. Used for: tender bids, security deposits, government contracts."
+  },
+  {
+    "id": "bank_chunk_95",
+    "text": "Application: Visit your business banking branch with the guarantee letter/format from the beneficiary, your financial statements, and collateral details. Processing: 3\u20137 working days. Charges: 0.5\u20131% of guarantee amount per year (minimum Rs. 500).\n\n---"
+  },
+  {
+    "id": "bank_chunk_96",
+    "text": "## How do I link my PAN with my bank account?\n\nPAN is typically linked during account opening. To update or verify linkage: NetBanking \u2192 My Profile \u2192 PAN Verification \u2192 Enter PAN \u2192 OTP confirmation. If PAN is not linked, transactions above Rs. 50,000 may be restricted and TDS at higher rate (20%) will apply.\n\n---"
+  },
+  {
+    "id": "bank_chunk_97",
+    "text": "## What is Form 15G and 15H, and when should I submit it?\n\nForm 15G (below 60 years): Self-declaration that your total income is below the taxable limit and TDS should not be deducted on FD interest. Form 15H (60 years and above): Same purpose for senior citizens."
+  },
+  {
+    "id": "bank_chunk_98",
+    "text": "Submit at the start of each financial year (April): NetBanking \u2192 Deposits \u2192 Submit Form 15G/H \u2192 Select FDs \u2192 Submit. If not submitted and interest exceeds Rs. 40,000, TDS at 10% is automatically deducted.\n\n---"
+  },
+  {
+    "id": "bank_chunk_99",
+    "text": "## What happens to my bank account when I die?\n\nThe nominee (if registered) can claim the account balance by submitting: death certificate, nominee's KYC documents, and claim form at the branch. Settlement within 15 working days."
+  },
+  {
+    "id": "bank_chunk_100",
+    "text": "If no nominee: Legal heirs need to provide succession certificate or legal heir certificate from court. This process takes longer (1\u20133 months). This is why adding a nominee to every account and FD is strongly recommended.\n\n---"
+  },
+  {
+    "id": "bank_chunk_101",
+    "text": "## How do I download my Form 26AS for income tax filing?\n\nForm 26AS shows all TDS deducted from your income, advance tax paid, and refunds. Download via: NetBanking \u2192 Tax Centre \u2192 Download Form 26AS \u2192 Select financial year \u2192 Download PDF. Or directly at incometax.gov.in \u2192 Login \u2192 View Form 26AS."
+  },
+  {
+    "id": "bank_chunk_102",
+    "text": "# Loans, EMI and Fixed Deposits \u2014 Banking FAQ\n\ncategory: loans_emi_fd\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_103",
+    "text": "## How do I apply for a personal loan?\n\nPersonal loans are available for salaried and self-employed customers without collateral."
+  },
+  {
+    "id": "bank_chunk_104",
+    "text": "Eligibility:\n- Age: 21\u201360 years (salaried), 25\u201365 years (self-employed)\n- Minimum monthly income: Rs. 25,000 (metro cities), Rs. 15,000 (other cities)\n- Work experience: Minimum 1 year in current job (salaried)\n- CIBIL score: 720 and above recommended"
+  },
+  {
+    "id": "bank_chunk_105",
+    "text": "Documents required:\n- PAN card and Aadhaar\n- Latest 3 months salary slips\n- Bank statement for last 6 months (salary credited account)\n- Form 16 or latest ITR\n\nApplication:\n- Mobile App: Loans \u2192 Personal Loan \u2192 Apply Now \u2192 Instant eligibility check\n- NetBanking: Products \u2192 Loans \u2192 Personal Loan \u2192 Apply\n- Branch: Meet the loan officer"
+  },
+  {
+    "id": "bank_chunk_106",
+    "text": "Pre-approved offers: Existing customers may see pre-approved loan offers in the mobile app with instant disbursal within 10 minutes.\n\nInterest rate: 10.5% to 24% per annum depending on credit profile. Processing fee: 1\u20132% of loan amount.\n\n---"
+  },
+  {
+    "id": "bank_chunk_107",
+    "text": "## How is my EMI calculated?\n\nEMI (Equated Monthly Instalment) is calculated using the reducing balance method:\n\nFormula: EMI = P \u00d7 r \u00d7 (1+r)^n / ((1+r)^n - 1)\nWhere P = Principal, r = Monthly interest rate (annual rate \u00f7 12), n = Number of months"
+  },
+  {
+    "id": "bank_chunk_108",
+    "text": "Example:\n- Loan: Rs. 5,00,000\n- Interest: 12% per annum (1% per month)\n- Tenure: 5 years (60 months)\n- EMI: Rs. 11,122 per month\n- Total interest paid: Rs. 1,67,320\n- Total payment: Rs. 6,67,320\n\nUse the EMI calculator in the mobile app: Home \u2192 Tools \u2192 EMI Calculator."
+  },
+  {
+    "id": "bank_chunk_109",
+    "text": "Key insight: Longer tenure = lower EMI but higher total interest paid. Shorter tenure = higher EMI but lower overall cost. Choose the shortest tenure your monthly cash flow can comfortably handle.\n\n---"
+  },
+  {
+    "id": "bank_chunk_110",
+    "text": "## Can I foreclose (prepay) my loan before the tenure ends?\n\nYes, most personal and vehicle loans can be prepaid. Rules:\n\nRBI guidelines for floating rate loans:\n- No foreclosure charges on floating rate loans for individual borrowers\n- Axis Bank floating rate loans: Zero prepayment penalty after 12 EMI payments"
+  },
+  {
+    "id": "bank_chunk_111",
+    "text": "Fixed rate loan foreclosure charges:\n- Before 12 EMIs: 4% of outstanding principal\n- 12\u201324 EMIs: 3% of outstanding principal\n- After 24 EMIs: 2% of outstanding principal (varies by loan type)"
+  },
+  {
+    "id": "bank_chunk_112",
+    "text": "Partial prepayment:\n- Minimum prepayment: Rs. 10,000 or 3\u00d7 EMI, whichever is higher\n- Can reduce EMI amount or reduce tenure (your choice \u2014 tenure reduction saves more interest)"
+  },
+  {
+    "id": "bank_chunk_113",
+    "text": "Process:\n1. Call 1800-419-5959 \u2192 Loan Services \u2192 Foreclosure request\n2. Get the foreclosure statement showing outstanding amount + charges\n3. Pay via NEFT/RTGS to the loan account\n\nAfter foreclosure: Collect the No Dues Certificate (NDC) and property documents if it was a secured loan within 7 working days.\n\n---"
+  },
+  {
+    "id": "bank_chunk_114",
+    "text": "## I missed an EMI \u2014 what should I do?\n\nIf you missed an EMI payment:\n\nImmediate action:\n1. Transfer funds to the account immediately\n2. The NACH system will re-attempt debit within 2 business days\n3. If re-attempt also fails, contact your loan relationship manager"
+  },
+  {
+    "id": "bank_chunk_115",
+    "text": "Charges levied:\n- EMI bounce charge: Rs. 400\u2013500 per instance\n- Late payment interest: 2\u20133% extra per month on overdue EMI\n- CIBIL reporting: Accounts overdue by 30+ days are reported to credit bureaus"
+  },
+  {
+    "id": "bank_chunk_116",
+    "text": "Request for one-time waiver:\nIf this is the first missed EMI and your repayment history is clean, contact your relationship manager and request a waiver of bounce charges. This is often granted as a goodwill gesture for customers with good track records."
+  },
+  {
+    "id": "bank_chunk_117",
+    "text": "EMI holiday / moratorium:\nIf you are facing temporary financial hardship, you may apply for a loan moratorium (EMI pause) for 1\u20133 months. Contact support. Interest accrues during moratorium and gets added to outstanding principal.\n\n---"
+  },
+  {
+    "id": "bank_chunk_118",
+    "text": "## How do I get a loan statement or repayment schedule?\n\nLoan statement: NetBanking \u2192 Loans \u2192 Select Loan Account \u2192 Download Statement"
+  },
+  {
+    "id": "bank_chunk_119",
+    "text": "Repayment schedule (amortisation table): \n- NetBanking \u2192 Loans \u2192 Select Loan Account \u2192 Repayment Schedule\n- Shows each EMI's breakup into principal and interest component\n- Useful for income tax interest deduction claims (home loan)"
+  },
+  {
+    "id": "bank_chunk_120",
+    "text": "Interest certificate (for tax purposes):\n- NetBanking \u2192 Loans \u2192 Select Loan Account \u2192 Interest Certificate\n- Shows total interest paid in a financial year\n- Mandatory for home loan income tax deduction under Section 24(b)"
+  },
+  {
+    "id": "bank_chunk_121",
+    "text": "Provisional certificate (beginning of year):\n- Available from April \u2014 shows estimated interest for the current financial year\n- Used for investment declaration to employer for TDS calculation\n\n---"
+  },
+  {
+    "id": "bank_chunk_122",
+    "text": "## How do I apply for a home loan?\n\nHome loans are available for purchase, construction, renovation, and balance transfer."
+  },
+  {
+    "id": "bank_chunk_123",
+    "text": "Documents required:\n- Identity: PAN + Aadhaar\n- Income: Last 3 months salary slips + Form 16 (salaried); 3 years ITR (self-employed)\n- Property: Agreement to sale, property title documents, approved building plan\n- Bank statement: 12 months"
+  },
+  {
+    "id": "bank_chunk_124",
+    "text": "Eligibility factors:\n- Gross income, number of dependents\n- Existing EMI obligations (should not exceed 50% of gross income)\n- Property valuation by bank's empanelled valuer\n- Legal title clearance of property"
+  },
+  {
+    "id": "bank_chunk_125",
+    "text": "Interest rates: 8.75% to 9.5% per annum (floating, linked to RBI repo rate). Tax benefits: Interest up to Rs. 2 lakh (self-occupied) under Section 24(b). Principal repayment up to Rs. 1.5 lakh under Section 80C.\n\nProcessing time: 15\u201320 working days for sanction after document submission.\n\n---"
+  },
+  {
+    "id": "bank_chunk_126",
+    "text": "## What is a Fixed Deposit and how do I open one?\n\nA Fixed Deposit (FD) allows you to invest a lump sum for a fixed period at a guaranteed interest rate higher than savings account rate."
+  },
+  {
+    "id": "bank_chunk_127",
+    "text": "Current FD rates (indicative):\n- 7 days to 29 days: 3.5% per annum\n- 30 days to 3 months: 4.0% per annum\n- 3 months to 6 months: 5.5% per annum\n- 6 months to 1 year: 6.5% per annum\n- 1 year to 2 years: 7.0% per annum\n- 2 years to 5 years: 7.1% per annum\n- 5 years (tax saver FD): 7.0% per annum"
+  },
+  {
+    "id": "bank_chunk_128",
+    "text": "Senior citizens get 0.5% additional interest on all tenures.\n\nTo open FD:\n- Mobile App: Deposits \u2192 Fixed Deposit \u2192 Amount, tenure, interest payout \u2192 Confirm\n- NetBanking: Accounts \u2192 Fixed Deposit \u2192 Open FD\n- Minimum amount: Rs. 5,000"
+  },
+  {
+    "id": "bank_chunk_129",
+    "text": "Tax: Interest earned is taxable as per your income slab. TDS of 10% is deducted if interest exceeds Rs. 40,000 per year (Rs. 50,000 for senior citizens). Submit Form 15G/15H to avoid TDS if income is below taxable limit.\n\n---"
+  },
+  {
+    "id": "bank_chunk_130",
+    "text": "## Can I break my Fixed Deposit before maturity?\n\nYes, FDs can be broken (prematurely withdrawn) subject to a penalty.\n\nPremature withdrawal penalty:\n- FDs broken before 1 year: 0.5% less than contracted rate or rate applicable for actual tenure held, whichever is lower\n- FDs broken after 1 year: 1% less than contracted rate"
+  },
+  {
+    "id": "bank_chunk_131",
+    "text": "Example: If you booked an FD at 7% for 2 years but break it after 1 year, the applicable rate is 6.5% (1 year rate) minus 1% penalty = 5.5% effective rate.\n\nTax Saver FDs (5-year): Cannot be broken before 5 years. Lock-in is mandatory."
+  },
+  {
+    "id": "bank_chunk_132",
+    "text": "Loan against FD: Instead of breaking your FD, you can take a loan against it at 1% above FD rate \u2014 much cheaper than a personal loan. Loan amount: up to 90% of FD value.\n\nProcess: NetBanking \u2192 Deposits \u2192 Fixed Deposit \u2192 Select FD \u2192 Premature Closure \u2192 Confirm.\n\n---"
+  },
+  {
+    "id": "bank_chunk_133",
+    "text": "## What is a Recurring Deposit (RD)?\n\nA Recurring Deposit allows you to invest a fixed amount every month and earn fixed deposit rates on the accumulated corpus."
+  },
+  {
+    "id": "bank_chunk_134",
+    "text": "How it works:\n- Choose a monthly investment amount (minimum Rs. 500) and tenure (6 months to 10 years)\n- Amount is auto-debited from your savings account on a fixed date each month\n- On maturity, you receive the total invested amount plus interest\n\nInterest rate: Same as FD rates for the chosen tenure. Senior citizen benefit of 0.5% applies."
+  },
+  {
+    "id": "bank_chunk_135",
+    "text": "Example: Rs. 5,000 per month for 2 years at 7% = Total investment Rs. 1,20,000 + Interest Rs. 9,128 = Maturity amount Rs. 1,29,128.\n\nTax treatment: Same as FD \u2014 interest is taxable, TDS applies above Rs. 40,000 annual interest.\n\nTo open: NetBanking \u2192 Deposits \u2192 Recurring Deposit \u2192 Set amount and tenure \u2192 Link to savings account."
+  },
+  {
+    "id": "bank_chunk_136",
+    "text": "# Security, Fraud Prevention and KYC \u2014 Banking FAQ\n\ncategory: security_fraud_kyc\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_137",
+    "text": "## I received a call from someone claiming to be from the bank asking for my OTP \u2014 what should I do?\n\nThis is a fraud attempt. Hang up immediately.\n\nThe bank will NEVER ask for:\n- Your OTP (One-Time Password)\n- Your full debit or credit card number\n- Your card PIN or CVV\n- Your NetBanking password\n- Your UPI PIN"
+  },
+  {
+    "id": "bank_chunk_138",
+    "text": "Legitimate bank communication:\n- We call only from registered numbers: 1800-419-5959, 1800-419-6969\n- We send SMS only from official sender IDs: AXISBK, AXISBN, HDFCBN\n- We never ask for sensitive information over the phone or via SMS links"
+  },
+  {
+    "id": "bank_chunk_139",
+    "text": "If you already shared your OTP or card details with a fraudster:\n1. Immediately block your card via the mobile app\n2. Change your NetBanking password and UPI PIN\n3. Call 1800-419-5959 to report the fraud\n4. File a complaint at cybercrime.gov.in or call 1930 (national cyber crime helpline)\n\n---"
+  },
+  {
+    "id": "bank_chunk_140",
+    "text": "## What are common banking frauds I should be aware of?\n\nVishing (Voice Phishing):\nFraudsters call pretending to be bank staff, RBI officers, or government officials. They claim your account will be frozen, you have won a prize, or your card is blocked. They ask for OTP, card number, or ask you to install remote access apps."
+  },
+  {
+    "id": "bank_chunk_141",
+    "text": "Phishing (Fake Websites and Emails):\nYou receive an email or SMS with a link to a fake bank website that looks identical to the real one. When you enter your credentials, the fraudster captures them."
+  },
+  {
+    "id": "bank_chunk_142",
+    "text": "SIM Swap Fraud:\nFraudsters gather your personal details through social media and approach your mobile network provider claiming your SIM is lost. They get a new SIM with your number, which gives them OTPs meant for you."
+  },
+  {
+    "id": "bank_chunk_143",
+    "text": "QR Code Scam:\nYou try to sell something on OLX or similar platforms. Buyer says they will pay via QR code \u2014 but the QR code is for a payment request (you pay, not receive). Scanning and entering your UPI PIN causes money to be debited from your account. Receiving money NEVER requires scanning a QR code or entering your PIN."
+  },
+  {
+    "id": "bank_chunk_144",
+    "text": "Fake Loan App Fraud:\nUnregistered apps offer instant loans and ask for KYC documents and access to your contacts. They charge hidden fees and blackmail users using their contacts list.\n\n---"
+  },
+  {
+    "id": "bank_chunk_145",
+    "text": "## How do I report a fraud or unauthorised transaction?\n\nImmediate reporting (within 3 business days) is critical for zero liability coverage:\n\nStep 1 \u2014 Block your card/account if needed:\n- Mobile App \u2192 Cards \u2192 Block Card\n- Call 1800-419-5959 (24/7)"
+  },
+  {
+    "id": "bank_chunk_146",
+    "text": "Step 2 \u2014 Report to the bank:\n- Call 1800-419-5959 \u2192 Press 9 \u2192 Fraud Reporting\n- NetBanking \u2192 Service Request \u2192 Report Fraud\n- Email: customerservice@axisbank.com with subject \"Fraud Report - [Your Account/Card Last 4 Digits]\""
+  },
+  {
+    "id": "bank_chunk_147",
+    "text": "Step 3 \u2014 File a police/cyber complaint:\n- National Cyber Crime Helpline: 1930 (call immediately for any cyber fraud)\n- Online: cybercrime.gov.in \u2192 File a Complaint \u2192 Financial Fraud\n- Local police station: File an FIR \u2014 the bank may require this for high-value fraud cases"
+  },
+  {
+    "id": "bank_chunk_148",
+    "text": "Step 4 \u2014 Track your complaint:\n- Bank complaint reference number provided immediately\n- RBI Ombudsman escalation if bank does not resolve within 30 days\n\nRBI Zero Liability: If fraud happened without your fault (data breach, card cloning), you get a full refund within 10 working days of reporting.\n\n---"
+  },
+  {
+    "id": "bank_chunk_149",
+    "text": "## What is KYC and why does the bank keep asking for it?\n\nKYC stands for Know Your Customer. It is a mandatory RBI requirement for all banks to verify the identity and address of their customers to prevent money laundering, terrorism financing, and fraud."
+  },
+  {
+    "id": "bank_chunk_150",
+    "text": "Types of KYC:\n- Full KYC: In-person verification with original documents \u2014 allows all banking features\n- Video KYC: Verification via live video call \u2014 allows most features\n- Minimum KYC: Limited documents \u2014 allows basic account with caps (max balance Rs. 1 lakh, annual credits Rs. 2 lakh)"
+  },
+  {
+    "id": "bank_chunk_151",
+    "text": "When does KYC need to be updated:\n- Every 2 years for high-risk customers\n- Every 8\u201310 years for low-risk customers\n- Whenever your address or name changes\n- When the bank's records show mismatches with Aadhaar database"
+  },
+  {
+    "id": "bank_chunk_152",
+    "text": "Consequences of pending KYC:\n- Account may be restricted (no new outward transactions)\n- Debit card and cheque book issuance blocked\n- NetBanking may be limited to view-only\n\nUpdate KYC: Mobile App \u2192 Service \u2192 KYC Update \u2192 Upload documents \u2192 Video KYC or branch visit.\n\n---"
+  },
+  {
+    "id": "bank_chunk_153",
+    "text": "## How do I update my KYC documents?\n\nKYC update process:"
+  },
+  {
+    "id": "bank_chunk_154",
+    "text": "Online (Video KYC):\n1. Mobile App \u2192 My Profile \u2192 Update KYC \u2192 Start Video KYC\n2. Keep your original PAN card and Aadhaar ready\n3. The video call is with a bank officer (9 AM to 6 PM, Monday to Saturday)\n4. You will be asked to show documents to the camera and answer verification questions"
+  },
+  {
+    "id": "bank_chunk_155",
+    "text": "5. Completion: 10\u201315 minutes. Account unrestricted within 24 hours."
+  },
+  {
+    "id": "bank_chunk_156",
+    "text": "In-person (Branch):\n1. Visit your home branch or any branch\n2. Carry original: Aadhaar, PAN card, and one recent photograph\n3. Fill KYC update form\n4. Completion: 2\u20133 working days"
+  },
+  {
+    "id": "bank_chunk_157",
+    "text": "Aadhaar-based OTP KYC (Limited update):\n1. NetBanking \u2192 My Profile \u2192 Update KYC \u2192 Aadhaar OTP\n2. Enter 12-digit Aadhaar number \u2192 OTP on Aadhaar-linked mobile\n3. Limited to name and address update only\n\n---"
+  },
+  {
+    "id": "bank_chunk_158",
+    "text": "## I think my NetBanking account has been compromised \u2014 what should I do?\n\nIf you suspect unauthorised access to your NetBanking:"
+  },
+  {
+    "id": "bank_chunk_159",
+    "text": "Immediate actions:\n1. Change your NetBanking password immediately \u2192 NetBanking \u2192 My Profile \u2192 Change Password\n2. If you cannot log in, call 1800-419-5959 to temporarily freeze NetBanking\n3. Check your recent transactions for any unauthorised activity\n4. Review active sessions: NetBanking \u2192 My Profile \u2192 Session Management \u2192 Log out all sessions"
+  },
+  {
+    "id": "bank_chunk_160",
+    "text": "5. Change your email password if the same password was used"
+  },
+  {
+    "id": "bank_chunk_161",
+    "text": "Signs of compromise:\n- Login notification for a device you don't recognise\n- Password change email you did not initiate\n- Transactions you did not make\n- Beneficiary added that you did not add"
+  },
+  {
+    "id": "bank_chunk_162",
+    "text": "Prevention going forward:\n- Use a unique password for NetBanking (not used anywhere else)\n- Enable login notifications via SMS and email\n- Never access NetBanking on public WiFi or shared computers\n- Enable Two-Factor Authentication if offered\n\n---"
+  },
+  {
+    "id": "bank_chunk_163",
+    "text": "## How do I enable two-factor authentication for NetBanking?\n\nTwo-factor authentication (2FA) requires both your password and an OTP for every login."
+  },
+  {
+    "id": "bank_chunk_164",
+    "text": "Setup:\n1. NetBanking \u2192 My Profile \u2192 Security Settings \u2192 Two-Factor Authentication\n2. Choose method: OTP on registered mobile (default) or Authenticator App\n3. OTP is sent on every login attempt and also for high-risk activities (adding beneficiary, large transfers)"
+  },
+  {
+    "id": "bank_chunk_165",
+    "text": "Additional security features to enable:\n- Login Alert SMS: Get SMS every time your account is logged into\n- Transaction Alert: SMS/email for every debit above Rs. 100\n- Beneficiary Addition Alert: SMS when a new payee is added (24-hour cooling period auto-applied)"
+  },
+  {
+    "id": "bank_chunk_166",
+    "text": "Hardware security key: Corporate customers can use FIDO2 hardware keys for enhanced security.\n\n---"
+  },
+  {
+    "id": "bank_chunk_167",
+    "text": "## My mobile or laptop with saved banking passwords was stolen \u2014 what should I do?"
+  },
+  {
+    "id": "bank_chunk_168",
+    "text": "For stolen mobile:\n1. Immediately call 1800-419-5959 to block NetBanking and card\n2. Block your SIM at your telecom provider to prevent SIM-based OTPs\n3. Remotely wipe your phone: Google Find My Device (Android) or iCloud Find My (iPhone)\n4. Change NetBanking password and UPI PIN from another device immediately"
+  },
+  {
+    "id": "bank_chunk_169",
+    "text": "5. Report the device theft to police for an FIR (needed for insurance)"
+  },
+  {
+    "id": "bank_chunk_170",
+    "text": "For stolen laptop:\n1. Change NetBanking password immediately from another device\n2. Log out all active sessions: NetBanking \u2192 My Profile \u2192 Active Sessions \u2192 Log Out All\n3. Clear saved passwords \u2014 contact support to trigger forced re-authentication"
+  },
+  {
+    "id": "bank_chunk_171",
+    "text": "Note: Saved banking passwords in browsers are a security risk. Use a dedicated password manager and never save banking passwords in your browser's built-in password storage.\n\n---"
+  },
+  {
+    "id": "bank_chunk_172",
+    "text": "## What is the RBI Banking Ombudsman and when should I approach it?\n\nThe RBI Banking Ombudsman is an independent authority that handles unresolved customer complaints against banks."
+  },
+  {
+    "id": "bank_chunk_173",
+    "text": "When to approach the Ombudsman:\n- Your complaint has not been resolved within 30 days of filing with the bank\n- You are not satisfied with the bank's resolution\n- The bank has rejected your complaint without a valid reason"
+  },
+  {
+    "id": "bank_chunk_174",
+    "text": "Types of complaints handled:\n- Unauthorised transactions not refunded\n- Failed ATM transactions, amount not returned\n- Excess charges or incorrect charges\n- Loan-related complaints\n- Non-delivery of financial services"
+  },
+  {
+    "id": "bank_chunk_175",
+    "text": "How to file:\n- Online: cms.rbi.org.in \u2192 Lodge a Complaint \u2192 Banking\n- Email: crpc@rbi.org.in\n- The complaint must first be filed with the bank and waited 30 days\n\nFiling with the Ombudsman is free of charge. Resolution typically within 30\u201345 days.\n\n---"
+  },
+  {
+    "id": "bank_chunk_176",
+    "text": "## What is the difference between a fraud and a dispute?\n\nFraud: Unauthorised transaction \u2014 you did not make the transaction and did not share credentials.\nExample: Card cloning, phishing, SIM swap resulting in transactions you never initiated.\nResolution: Zero liability if reported promptly. Full refund after investigation."
+  },
+  {
+    "id": "bank_chunk_177",
+    "text": "Dispute: Authorised transaction with a problem.\nExample: You made a payment but did not receive goods, merchant charged wrong amount, duplicate charge.\nResolution: Chargeback process \u2014 bank disputes with merchant's bank. May take 30\u201345 days."
+  },
+  {
+    "id": "bank_chunk_178",
+    "text": "Key difference: In a fraud, you are the victim. In a dispute, you made the payment but the transaction has an issue. Both are handled by the bank but through different processes and timelines.\n\nAlways clearly state which type of issue you are raising \u2014 fraud or dispute \u2014 when contacting support, as they are processed by different teams."
+  },
+  {
+    "id": "bank_chunk_179",
+    "text": "# Account and Balance \u2014 Banking FAQ\n\ncategory: account_balance\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_180",
+    "text": "## What is the minimum balance for a savings account?"
+  },
+  {
+    "id": "bank_chunk_181",
+    "text": "The minimum monthly average balance (MAB) for a regular savings account is Rs. 10,000 for metro branches and Rs. 5,000 for semi-urban and rural branches. Failure to maintain MAB attracts a non-maintenance charge of Rs. 500 per month for metro and Rs. 250 per month for semi-urban branches"
+  },
+  {
+    "id": "bank_chunk_182",
+    "text": ". 250 per month for semi-urban branches. The MAB is calculated as the average of daily closing balances across the month."
+  },
+  {
+    "id": "bank_chunk_183",
+    "text": "---"
+  },
+  {
+    "id": "bank_chunk_184",
+    "text": "## How do I check my account balance?\n\nYou can check your account balance through the following channels:"
+  },
+  {
+    "id": "bank_chunk_185",
+    "text": "- NetBanking: Login at netbanking.axisbank.com \u2192 Dashboard \u2192 Account Summary\n- Mobile Banking App: Home screen shows available and current balance\n- ATM: Insert card \u2192 Balance Enquiry (free, unlimited times)\n- SMS Banking: Send BAL to 56161600 from your registered mobile number"
+  },
+  {
+    "id": "bank_chunk_186",
+    "text": "- Missed Call: Give a missed call to 1800-419-6969 from your registered number\n- Passbook: Update at any branch passbook kiosk"
+  },
+  {
+    "id": "bank_chunk_187",
+    "text": "Available balance is the amount you can currently withdraw. Current balance may include uncleared cheques or pending transactions.\n\n---"
+  },
+  {
+    "id": "bank_chunk_188",
+    "text": "## What is the difference between available balance and current balance?\n\nCurrent balance is the total amount in your account including all credits and debits posted. Available balance is the amount you can actually withdraw or use \u2014 it excludes holds, uncleared deposits, and lien amounts."
+  },
+  {
+    "id": "bank_chunk_189",
+    "text": "Example: If your current balance is Rs. 50,000 but there is a lien of Rs. 10,000 for a fixed deposit margin, your available balance will be Rs. 40,000.\n\n---"
+  },
+  {
+    "id": "bank_chunk_190",
+    "text": "## Why is my transaction pending?\n\nPending transactions are temporary authorisation holds placed by merchants during payment processing. They typically settle within 2\u20133 business days. Common reasons for pending status:"
+  },
+  {
+    "id": "bank_chunk_191",
+    "text": "- Hotel check-in holds: Hotels pre-authorise your card for the estimated stay amount\n- Fuel station payments: Some stations place a hold before the actual amount is confirmed\n- Online purchases: Payment authorised but merchant has not captured the amount yet\n- ATM transactions: International ATM transactions may show as pending for 24\u201348 hours"
+  },
+  {
+    "id": "bank_chunk_192",
+    "text": "If a pending charge does not settle within 7 business days, it is automatically reversed. Contact support if it exceeds this window.\n\n---"
+  },
+  {
+    "id": "bank_chunk_193",
+    "text": "## How do I update my mobile number linked to my account?\n\nMobile number update requires in-person verification for security reasons.\n\nOption 1 \u2014 Branch visit (recommended):\nVisit your nearest branch with original Aadhaar card and PAN card. Fill the mobile number updation form. The new number is activated within 24 hours."
+  },
+  {
+    "id": "bank_chunk_194",
+    "text": "Option 2 \u2014 NetBanking (if old number is still accessible):\nLogin \u2192 My Profile \u2192 Update Mobile Number \u2192 OTP verification on old number \u2192 Enter new number \u2192 OTP sent to new number \u2192 Confirm.\n\nOption 3 \u2014 Video KYC:\nAvailable for select account types. Initiate via mobile app \u2192 Services \u2192 Update Mobile Number \u2192 Video KYC."
+  },
+  {
+    "id": "bank_chunk_195",
+    "text": "Note: Mobile number is your primary security identifier. Fraudsters often impersonate bank staff to change your mobile number. Never share OTPs with anyone calling claiming to be from the bank.\n\n---"
+  },
+  {
+    "id": "bank_chunk_196",
+    "text": "## What are the NEFT, RTGS and IMPS transaction limits?\n\nIMPS (Immediate Payment Service):\n- Limit: Up to Rs. 5,00,000 per transaction\n- Timing: Available 24 hours, 7 days a week including holidays\n- Settlement: Instant\n- Charges: Rs. 5 for up to Rs. 1,000; Rs. 15 for Rs. 1,000\u20131 lakh; Rs. 25 for above Rs. 1 lakh (charges vary by bank)"
+  },
+  {
+    "id": "bank_chunk_197",
+    "text": "NEFT (National Electronic Funds Transfer):\n- Limit: No upper limit per transaction\n- Timing: Monday to Saturday, 8 AM to 7 PM (holiday batches available)\n- Settlement: Hourly batches (typically 30\u201360 minutes)\n- Charges: Free for amounts up to Rs. 10,000 via NetBanking; minimal charges for branch NEFT"
+  },
+  {
+    "id": "bank_chunk_198",
+    "text": "RTGS (Real Time Gross Settlement):\n- Minimum: Rs. 2,00,000 per transaction\n- No upper limit\n- Timing: Monday to Saturday, 8 AM to 4:30 PM\n- Settlement: Real-time (within minutes)\n- Best for: High-value property payments, bulk business transfers"
+  },
+  {
+    "id": "bank_chunk_199",
+    "text": "UPI (Unified Payments Interface):\n- Standard limit: Rs. 1,00,000 per transaction\n- Verified merchants: Up to Rs. 2,00,000 per transaction\n- Some categories (IPO, tax): Up to Rs. 5,00,000\n- Timing: 24 hours, 7 days\n\n---"
+  },
+  {
+    "id": "bank_chunk_200",
+    "text": "## How do I open a joint account?\n\nTo add a joint holder to an existing account or open a new joint account:\n\nDocuments required for each applicant:\n- PAN card (mandatory)\n- Aadhaar card or passport (address proof)\n- Passport-size photographs (2 copies each)"
+  },
+  {
+    "id": "bank_chunk_201",
+    "text": "Process:\n1. Visit your home branch\n2. Fill the Joint Account Opening / Addition of Joint Holder form\n3. Both applicants must be present and sign in person\n4. Choose operating mode: Either or Survivor, Anyone or Survivor, Jointly, Former or Survivor\n\nProcessing time: 3\u20135 working days. Joint account cannot be opened online.\n\n---"
+  },
+  {
+    "id": "bank_chunk_202",
+    "text": "## What is a lien on my account?\n\nA lien is a hold placed on your account balance that restricts withdrawal of that specific amount. Common reasons for lien:"
+  },
+  {
+    "id": "bank_chunk_203",
+    "text": "- Fixed deposit as loan collateral: Bank marks a lien on your FD when you take a loan against it\n- Court order or legal attachment: Government or legal authorities may direct the bank to freeze funds\n- Bank guarantee margin: Lien on your account for a bank guarantee issued on your behalf"
+  },
+  {
+    "id": "bank_chunk_204",
+    "text": "- Cheque return charges: Temporary lien until charges are recovered"
+  },
+  {
+    "id": "bank_chunk_205",
+    "text": "To check if there is a lien: NetBanking \u2192 Account Details \u2192 Lien Details. Contact your branch to understand the reason and process for lien removal.\n\n---"
+  },
+  {
+    "id": "bank_chunk_206",
+    "text": "## Can I have multiple savings accounts in the same bank?\n\nYes, you can hold multiple savings accounts in the same bank. However:"
+  },
+  {
+    "id": "bank_chunk_207",
+    "text": "- Each account has its own MAB requirement\n- KYC documents may need to be re-submitted if already expired\n- Some banks limit the number of savings accounts per individual (typically 3\u20135)\n- Salary account, women's account, senior citizen account \u2014 special variants may be available"
+  },
+  {
+    "id": "bank_chunk_208",
+    "text": "Having multiple accounts does not affect your CIBIL score. However, maintaining insufficient balance across multiple accounts can lead to multiple non-maintenance charges.\n\n---"
+  },
+  {
+    "id": "bank_chunk_209",
+    "text": "## My account is showing a negative balance \u2014 what does this mean?\n\nA negative balance means your account has been overdrawn. This can happen due to:"
+  },
+  {
+    "id": "bank_chunk_210",
+    "text": "- Auto-debit charges (annual card fee, MAB charges) debited when balance was zero\n- Cheque returned but charges were applied to the account\n- EMI deducted when balance was insufficient (bank may still debit creating overdraft)"
+  },
+  {
+    "id": "bank_chunk_211",
+    "text": "Consequences of negative balance:\n- Further transactions may be declined\n- Interest on negative balance at overdraft rates\n- Continued negative balance may trigger account freeze\n\nAction: Transfer funds immediately to bring balance positive. Contact support if this happened due to a bank error.\n\n---"
+  },
+  {
+    "id": "bank_chunk_212",
+    "text": "## How do I get a bank account statement?\n\nAccount statements are available through multiple channels:"
+  },
+  {
+    "id": "bank_chunk_213",
+    "text": "- NetBanking: Login \u2192 Accounts \u2192 Account Statement \u2192 Choose date range \u2192 Download PDF\n- Mobile App: Accounts \u2192 View Statement \u2192 Download\n- Email Statement: Register for email statement via NetBanking \u2192 Services \u2192 Email Statement\n- Branch: Request a certified statement at your home branch (charges may apply for older records)"
+  },
+  {
+    "id": "bank_chunk_214",
+    "text": "- ATM: Mini statement (last 8 transactions) available at any bank ATM"
+  },
+  {
+    "id": "bank_chunk_215",
+    "text": "Statements can be downloaded for up to 10 years of transaction history via NetBanking. For older records, contact your branch. Certified statements for legal or visa purposes must be obtained from the branch with branch manager signature.\n\n---"
+  },
+  {
+    "id": "bank_chunk_216",
+    "text": "## What happens to my account if I do not transact for a long time?\n\nAccounts are classified as follows based on inactivity:\n\nDormant Account: No customer-initiated transaction for 2 consecutive years. Interest continues to be credited. No customer-initiated debit transactions allowed until account is re-activated."
+  },
+  {
+    "id": "bank_chunk_217",
+    "text": "Unclaimed Deposits: If dormant for 10 years, the balance is transferred to the Depositor Education and Awareness Fund (DEAF) maintained by RBI. You can still claim this amount from the bank at any time with proper documentation.\n\nRe-activation: Visit your branch with KYC documents and a written request. Re-activation takes 1\u20132 business days."
+  },
+  {
+    "id": "bank_chunk_218",
+    "text": "---"
+  },
+  {
+    "id": "bank_chunk_219",
+    "text": "## How do I close my savings account?\n\nTo close your savings account:"
+  },
+  {
+    "id": "bank_chunk_220",
+    "text": "To close your savings account:\n\n1. Visit your home branch with original KYC documents and debit card\n2. Fill the Account Closure Form\n3. Return your unused cheque leaves and debit card (cut the card before handing over)\n4. Choose closure proceeds: Cash (up to Rs. 20,000) or transfer to another bank account via NEFT/IMPS"
+  },
+  {
+    "id": "bank_chunk_221",
+    "text": "Important before closing:\n- Ensure all pending EMIs, auto-debits, and recurring mandates are cancelled\n- Delink your account from UPI apps, income tax portal, and other registrations\n- Collect your final account statement for records\n\nProcessing time: 7 working days. Final interest is credited at the time of closure."
+  },
+  {
+    "id": "bank_chunk_222",
+    "text": "# Debit and Credit Cards \u2014 Banking FAQ\n\ncategory: cards\nlast_updated: 2024-12-01\nsource: banking-help-centre\n\n---"
+  },
+  {
+    "id": "bank_chunk_223",
+    "text": "## My debit card is blocked \u2014 how do I unblock it?\n\nA debit card gets blocked for the following reasons:\n\n1. Wrong PIN entered 3 times consecutively\n2. Customer-initiated block via NetBanking or mobile app\n3. Bank-initiated block due to suspicious activity\n4. Card reported lost or stolen\n\nTo unblock:"
+  },
+  {
+    "id": "bank_chunk_224",
+    "text": "To unblock:\n\nCase 1 \u2014 Wrong PIN block (self-unblocks after 24 hours):\nWait 24 hours and try again with the correct PIN. Or reset your PIN via ATM \u2192 PIN Change option.\n\nCase 2 \u2014 Blocked via NetBanking/App:\nLogin \u2192 Cards \u2192 Manage Card \u2192 Unblock Card \u2192 OTP verification required."
+  },
+  {
+    "id": "bank_chunk_225",
+    "text": "Case 3 \u2014 Bank-initiated block:\nCall our 24/7 card helpline 1800-419-5959 or visit your nearest branch. Security verification required before unblocking.\n\nCase 4 \u2014 Reported lost/stolen:\nA blocked card reported as lost cannot be unblocked. A replacement card will be issued within 5\u20137 working days.\n\n---"
+  },
+  {
+    "id": "bank_chunk_226",
+    "text": "## How do I block my card immediately if it is lost or stolen?\n\nIf your card is lost or stolen, block it immediately through any of these channels:"
+  },
+  {
+    "id": "bank_chunk_227",
+    "text": "Fastest options (available 24/7):\n- Mobile App: Login \u2192 Cards \u2192 Block Card \u2192 Select reason \u2192 Confirm\n- NetBanking: Cards \u2192 Block/Hot-list Card \u2192 OTP verification\n- IVR: Call 1800-419-5959 \u2192 Press 1 for Card Services \u2192 Press 2 to Block Card"
+  },
+  {
+    "id": "bank_chunk_228",
+    "text": "Branch or Customer Care (24/7):\n- Call 1800-419-5959 and speak to an agent\n- Provide your card number last 4 digits and date of birth for verification\n\nAfter blocking, apply for a replacement card. Your account funds are not at risk once the card is blocked. Any disputed transactions after the block time will be reversed after investigation."
+  },
+  {
+    "id": "bank_chunk_229",
+    "text": "---"
+  },
+  {
+    "id": "bank_chunk_230",
+    "text": "## How do I change my debit card PIN?\n\nGreen PIN (first-time PIN set for new card):\n- ATM: Insert new card \u2192 Select Green PIN \u2192 Enter OTP sent to registered mobile \u2192 Set new PIN\n- NetBanking: Cards \u2192 Set PIN \u2192 OTP verification \u2192 Set new PIN\n- Mobile App: Cards \u2192 Set/Change PIN \u2192 OTP \u2192 New PIN"
+  },
+  {
+    "id": "bank_chunk_231",
+    "text": "PIN Change (if you know current PIN):\n- Any bank ATM: Select More Options \u2192 PIN Change \u2192 Enter old PIN \u2192 Set new PIN\n- NetBanking: Cards \u2192 Change PIN \u2192 Verify current PIN \u2192 Set new PIN"
+  },
+  {
+    "id": "bank_chunk_232",
+    "text": "If you forgot your PIN:\n- You cannot recover your PIN \u2014 PINs are not stored by the bank\n- Reset via NetBanking \u2192 Cards \u2192 Reset PIN \u2192 OTP on registered mobile \u2192 Set new PIN\n\n---"
+  },
+  {
+    "id": "bank_chunk_233",
+    "text": "## My card was used for a transaction I did not authorise \u2014 what should I do?\n\nFor unauthorised transactions:\n\nImmediate steps:\n1. Block your card immediately (see above)\n2. Note the transaction date, amount, and merchant name from your statement\n3. Contact us within 3 business days for zero liability coverage"
+  },
+  {
+    "id": "bank_chunk_234",
+    "text": "Dispute process:\n- Call 1800-419-5959 or raise dispute via NetBanking \u2192 Cards \u2192 Dispute Transaction\n- Provide: transaction date, amount, last 4 digits of card, and why the transaction is unauthorised\n- Case reference number will be given immediately"
+  },
+  {
+    "id": "bank_chunk_235",
+    "text": "RBI Zero Liability Policy:\n- If the fraud happened without your negligence (card cloned, data stolen): Full refund within 10 working days\n- If OTP was shared by you unknowingly: Liability determined by investigation\n- If the card was physically misused after theft that was not reported: Partial or no liability"
+  },
+  {
+    "id": "bank_chunk_236",
+    "text": "Investigation timeline: 7\u201330 working days depending on merchant and bank involved.\n\n---"
+  },
+  {
+    "id": "bank_chunk_237",
+    "text": "## What are the daily limits on my debit card?\n\nStandard debit card daily limits (can be changed via NetBanking):\n\nATM Cash Withdrawal:\n- Classic/Savings card: Rs. 25,000 per day\n- Platinum card: Rs. 50,000 per day\n- Business card: Rs. 1,00,000 per day"
+  },
+  {
+    "id": "bank_chunk_238",
+    "text": "POS (Point of Sale) / Swipe transactions:\n- Classic: Rs. 1,00,000 per day\n- Platinum: Rs. 2,00,000 per day\n- Business: Rs. 5,00,000 per day\n\nOnline Transactions:\n- Classic: Rs. 50,000 per day\n- Platinum: Rs. 1,00,000 per day\n- Business: Rs. 2,00,000 per day"
+  },
+  {
+    "id": "bank_chunk_239",
+    "text": "To change limits: NetBanking \u2192 Cards \u2192 Manage Card Limits \u2192 Set new limits \u2192 OTP verification. Changes take effect immediately.\n\n---"
+  },
+  {
+    "id": "bank_chunk_240",
+    "text": "## How do I enable or disable international transactions on my card?\n\nInternational transactions are disabled by default on most debit cards for security."
+  },
+  {
+    "id": "bank_chunk_241",
+    "text": "To enable for travel:\n- NetBanking: Cards \u2192 Manage Card \u2192 International Usage \u2192 Enable \u2192 Set limit \u2192 OTP\n- Mobile App: Cards \u2192 International Usage \u2192 Toggle ON \u2192 OTP confirmation\n- Call 1800-419-5959 and request enablement (takes 2 hours to activate)"
+  },
+  {
+    "id": "bank_chunk_242",
+    "text": "Enable at least 48 hours before travel. Remember to disable after return \u2014 NetBanking \u2192 Cards \u2192 Disable International Usage.\n\nNote: International ATM withdrawals have an additional fee of Rs. 125 + 3.5% foreign currency markup per transaction.\n\n---"
+  },
+  {
+    "id": "bank_chunk_243",
+    "text": "## My card was swallowed by an ATM \u2014 what should I do?\n\nIf an ATM retains your card:\n\nImmediate action:\n1. Note the bank name, ATM location, date, and time\n2. Call 1800-419-5959 immediately to block the card as a precaution\n3. Do not leave the ATM if there are people nearby who could retrieve it"
+  },
+  {
+    "id": "bank_chunk_244",
+    "text": "Retrieval:\n- If it is our bank ATM: Our ATM operations team will retrieve and destroy the card within 24 hours. You can apply for a replacement.\n- If it is another bank ATM: Contact that bank's helpline. Cards are typically held for 24\u201348 hours and then destroyed. Apply for a replacement with us."
+  },
+  {
+    "id": "bank_chunk_245",
+    "text": "Apply for replacement card via NetBanking \u2192 Cards \u2192 Replace Card \u2192 Select reason \"ATM retained card\".\n\n---"
+  },
+  {
+    "id": "bank_chunk_246",
+    "text": "## How do I apply for a credit card?\n\nYou can apply for a credit card if you meet the eligibility criteria:"
+  },
+  {
+    "id": "bank_chunk_247",
+    "text": "Eligibility:\n- Age: 18\u201370 years\n- Income: Minimum Rs. 25,000 per month (salaried) or Rs. 3 lakh per year (self-employed)\n- CIBIL score: 720 and above recommended (below 700 may be rejected)\n- Existing relationship with the bank (savings account holder gets faster approval)"
+  },
+  {
+    "id": "bank_chunk_248",
+    "text": "Application process:\n- Mobile App: Cards \u2192 Apply for Credit Card \u2192 Choose card variant \u2192 Fill application \u2192 Upload documents\n- NetBanking: Products \u2192 Credit Cards \u2192 Apply Now\n- Branch: Fill physical application form"
+  },
+  {
+    "id": "bank_chunk_249",
+    "text": "Documents required:\n- PAN card\n- Aadhaar or passport (address proof)\n- Latest 3 months salary slips or 2 years ITR (for self-employed)\n- Bank statement for last 6 months\n\nProcessing time: 7\u201310 working days. Approval is subject to credit assessment.\n\n---"
+  },
+  {
+    "id": "bank_chunk_250",
+    "text": "## My credit card bill is due \u2014 what happens if I pay only the minimum amount?\n\nIf you pay only the minimum amount due (typically 5% of outstanding or Rs. 200, whichever is higher):"
+  },
+  {
+    "id": "bank_chunk_251",
+    "text": "- No late payment penalty is charged\n- However, interest is charged on the remaining balance at 3\u20133.5% per month (36\u201342% annually)\n- Your credit limit is reduced by the outstanding balance\n- Carrying a balance month over month leads to compounding interest"
+  },
+  {
+    "id": "bank_chunk_252",
+    "text": "Always pay the full statement balance by the due date to avoid interest. If you cannot pay in full, pay as much as possible beyond the minimum. The interest on credit cards is one of the highest in the financial system.\n\n---"
+  },
+  {
+    "id": "bank_chunk_253",
+    "text": "## What is a credit card cash advance and should I use it?\n\nA cash advance is withdrawing cash from an ATM using your credit card.\n\nCharges:\n- Cash advance fee: 2.5% of the amount withdrawn or Rs. 500, whichever is higher\n- Interest: Charged from the day of withdrawal (no interest-free period unlike purchases)\n- Interest rate: 3\u20133.5% per month"
+  },
+  {
+    "id": "bank_chunk_254",
+    "text": "When to use: Only in genuine emergencies when no other option exists. A cash advance of Rs. 10,000 for 30 days costs approximately Rs. 600\u2013700 in fees and interest.\n\nAlternative: Use your debit card, UPI, or a personal loan for better rates.\n\n---"
+  },
+  {
+    "id": "bank_chunk_255",
+    "text": "## How do I increase my credit card limit?\n\nCredit limit increase can be requested after holding the card for 6+ months:\n\n- Mobile App: Cards \u2192 Credit Card \u2192 Limit Enhancement \u2192 Apply \u2192 OTP\n- NetBanking: Cards \u2192 Manage Credit Card \u2192 Limit Enhancement Request\n- The bank may do a soft credit pull to assess eligibility"
+  },
+  {
+    "id": "bank_chunk_256",
+    "text": "Factors considered: Payment history (no defaults), income, existing liabilities, CIBIL score. A permanent limit increase may require re-submission of income documents. A temporary limit increase (for a specific purchase period) is also available for up to 60 days.\n\n---"
+  },
+  {
+    "id": "bank_chunk_257",
+    "text": "## What is the grace period on a credit card?\n\nThe interest-free grace period is the time between your statement generation date and the payment due date \u2014 typically 18\u201325 days.\n\nExample:\n- Statement date: 1st of every month\n- Due date: 20th of every month\n- Grace period: 20 days"
+  },
+  {
+    "id": "bank_chunk_258",
+    "text": "During this period, no interest accrues on new purchases if you pay the full outstanding before the due date. If you carry a balance from the previous month, there is no grace period on new purchases \u2014 interest starts accruing from the transaction date."
+  }
+]

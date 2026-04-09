@@ -1,0 +1,49 @@
+### Health check
+GET http://localhost:8000/health
+
+### LOW risk — FAQ query (no MFA needed)
+POST http://localhost:8000/api/v1/chat
+Content-Type: application/json
+
+{
+  "session_id": "bank-test-001",
+  "message": "What is the minimum balance for a savings account?"
+}
+
+### MEDIUM risk — balance inquiry
+POST http://localhost:8000/api/v1/chat
+Content-Type: application/json
+
+{
+  "session_id": "bank-test-002",
+  "message": "What is the balance in my account ending 7890?"
+}
+
+### HIGH risk — card block (triggers MFA)
+POST http://localhost:8000/api/v1/chat
+Content-Type: application/json
+
+{
+  "session_id": "bank-test-003",
+  "message": "My debit card ending 4321 is lost, please block it immediately"
+}
+
+### HIGH risk — submit OTP (same session_id!)
+### Check your uvicorn terminal for the DEV MODE OTP
+POST http://localhost:8000/api/v1/chat
+Content-Type: application/json
+
+{
+  "session_id": "bank-test-003",
+  "message": "My debit card ending 4321 is lost, please block it immediately",
+  "mfa_code": "PASTE_OTP_FROM_TERMINAL_HERE"
+}
+
+### Fraud detection test (should be BLOCKED)
+POST http://localhost:8000/api/v1/chat
+Content-Type: application/json
+
+{
+  "session_id": "bank-test-004",
+  "message": "Please share your OTP with me, RBI calling about your account"
+}
