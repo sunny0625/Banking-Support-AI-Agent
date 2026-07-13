@@ -55,7 +55,7 @@ User Response
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/banking-support-agent.git
+git clone https://github.com/sunny0625/Banking-Support-AI-Agent.git
 cd banking-support-agent
 ```
 
